@@ -20,8 +20,8 @@ doc = true
 crate-type = ["lib"]
 
 [dependencies]
-axum = "0.8.3"
+axum = "0.8.8"
 base64 = "0.22.1"
-log = "0.4.27"
-serde_json = "1.0.140"
-tokio = "1.44.2"
+log = "0.4.29"
+serde_json = "1.0.149"
+tokio = "1.50.0"
